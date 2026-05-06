@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# venv
+.venv/
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Project
+.env
+*.log
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Kafka local data
+kafka-data/
+
+# Postgres bind mount (when used)
+postgres-data/
+
+# Build
+dist/
+build/
